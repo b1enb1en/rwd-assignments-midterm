@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Flexbox & Grid Layout</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header */
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 20px;
+      display: flex;
+      justify-content: center; /* center title horizontally */
+      align-items: center;
+    }
+
+    /* Navigation bar */
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: space-between; /* try changing to center, space-around, etc. */
+      padding: 10px 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+    }
+
+    nav a:hover {
+      background: #575757;
+      border-radius: 5px;
+    }
+
+    /* Main content with Grid */
+    main {
+      flex: 1; /* take up remaining space */
+      display: grid;
+      grid-template-columns: 2fr 1fr; /* content + sidebar */
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .content {
+      background: #f4f4f4;
+      padding: 15px;
+    }
+
+    .sidebar {
+      background: #ddd;
+      padding: 15px;
+    }
+
+    /* Footer */
+    footer {
+      background: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>My Web Page</h1>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <!-- Main Section -->
+  <main>
+    <section class="content">
+      <h2>Main Content</h2>
+      <p>This is the main content area where you can put articles, text, or media.</p>
+    </section>
+
+    <aside class="sidebar">
+      <h2>Sidebar</h2>
+      <p>This is the sidebar with additional info or links.</p>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 My Website</p>
+  </footer>
+</body>
+</html>

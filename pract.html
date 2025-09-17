@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  header {
+    background: #4CAF50;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  nav {
+    background: #333;
+    display: flex;
+    justify-content: center; 
+    padding: 20px 30px;
+  }
+  nav a {
+    color: white;
+    text-decoration: none;
+    padding: 16px 22px;
+  }
+  nav a:hover {
+    background: #575757;
+    border-radius: 5px;
+  }
+
+  main { 
+    flex: 1;
+    display: grid;
+    grid-template-columns: 2fr 1fr; 
+    margin: 5px;
+    gap: 5px;
+    padding: 50px;
+  }
+  .content {
+    background: #99f060;
+    padding: 25px;
+  }
+  .sidebar {
+    background: #dff3c5;
+    padding: 20px;
+  }
+
+  footer {
+    background: #4CAF50;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 25px;
+  }
+</style>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Quick Practice</title>
+</head>
+<body>
+  <div>
+  <header>
+    <h1>Practice</h1>
+  </header>
+  <nav>
+    <a href="https://en.wikipedia.org/wiki/Home">Home</a> |
+    <a href="https://en.wikipedia.org/wiki/About">About</a> |
+    <a href="https://en.wikipedia.org/wiki/Contact">Contact</a>
+  </nav>
+  <main>
+    <section class="content">
+      <h2>Content</h2>
+      <p>This is the Contents</p>
+    </section>
+    <aside class="sidebar">
+      <h2>Sidebar</h2>
+      <p>This is the Sidebar</p>
+    </aside>
+  </main>
+  <footer>
+    <p>© 2025 Quick Practice</p>
+  </footer>
+  </div>
+</body>
+</html>
